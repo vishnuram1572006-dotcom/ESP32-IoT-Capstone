@@ -1,1 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 IoT Monitoring Dashboard</title>
 
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>ESP32 IoT Monitoring</h1>
+        <p>Real-Time Light Intensity Dashboard</p>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="card">
+            <h2>Light Intensity</h2>
+            <div class="reading">
+                <span id="lightValue">--</span>
+                <small>ADC Value</small>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>MQTT Connection</h2>
+            <p id="mqttStatus">Disconnected</p>
+        </section>
+
+        <section class="card">
+            <h2>Device Status</h2>
+            <p id="deviceStatus">Waiting for data</p>
+        </section>
+
+        <section class="card chart-card">
+            <h2>Live Sensor Readings</h2>
+            <canvas id="lightChart"></canvas>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
