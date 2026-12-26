@@ -1,1 +1,118 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    min-height: 100vh;
+}
+
+header {
+    padding: 30px 7%;
+    background: #111827;
+    border-bottom: 1px solid #263244;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.dashboard {
+    width: 86%;
+    max-width: 1200px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #172235;
+    border: 1px solid #29384d;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.card h2 {
+    font-size: 17px;
+    color: #cbd5e1;
+    margin-bottom: 22px;
+}
+
+.reading {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+#lightValue {
+    font-size: 52px;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.reading small {
+    color: #94a3b8;
+}
+
+#mqttStatus,
+#deviceStatus {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 20px;
+    background: #334155;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.status-online {
+    background: #064e3b !important;
+    color: #6ee7b7 !important;
+}
+
+.status-offline {
+    background: #7f1d1d !important;
+    color: #fecaca !important;
+}
+
+.chart-card {
+    grid-column: 1 / -1;
+    min-height: 350px;
+}
+
+.chart-card canvas {
+    max-height: 280px;
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+
+    .chart-card {
+        grid-column: auto;
+    }
+
+    header {
+        padding: 25px 5%;
+    }
+
+    #lightValue {
+        font-size: 42px;
+    }
+}
+
