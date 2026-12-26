@@ -13,7 +13,7 @@ const mqttStatus = document.getElementById("mqttStatus");
 const deviceStatus = document.getElementById("deviceStatus");
 
 // Device timeout
-const DEVICE_TIMEOUT = 10000;
+const DEVICE_TIMEOUT = 20000;
 let lastMessageTime = 0;
 
 // Chart Configuration
