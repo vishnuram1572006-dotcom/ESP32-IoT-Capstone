@@ -1,1 +1,18 @@
 
+# Private configuration
+firmware/config.h
+.env
+.env.*
+
+# Development files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Temporary files
+*.log
+
